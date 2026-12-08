@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Aalstvoorstestraat 8</title>
+<style>body{font:16px system-ui,sans-serif;margin:0;background:#f5f1ea;color:#3b2f24;display:flex;min-height:100vh;align-items:center;justify-content:center}
+form{background:#fff;padding:28px;border-radius:14px;box-shadow:0 2px 12px #0001;width:min(340px,86vw)}h1{font-size:20px;margin:0 0 14px}
+input[type=password]{width:100%;box-sizing:border-box;font-size:16px;padding:10px;border:1px solid #cdbfae;border-radius:8px}
+button{margin-top:14px;width:100%;font-size:16px;padding:10px;border:0;border-radius:8px;background:#7a5a3c;color:#fff;cursor:pointer}
+label{display:block;margin-top:10px;font-size:14px;color:#6b5a48}#e{color:#b42318;font-size:14px;min-height:1.2em;margin-top:8px}</style></head><body>
+<form id="f"><h1>🔒 Beveiligde pagina</h1><input type="password" id="p" placeholder="Wachtwoord" autocomplete="current-password" autofocus>
+<label><input type="checkbox" id="r" checked> Onthouden op dit apparaat</label><button>Openen</button><div id="e"></div></form>
+<script>
+(async()=>{const S="up2gcSQH/ZIoG4Qy+q5Ovg==",D="Ro5NYgyQnk2r+LWX.fZ+NqlZnWuz2B7GlCpFBGEOrehAAt4jR3rdWfqxFpa//7/jOcZ5lc6sIHuaRqdmxczrz24jd2kRkZ2IcJahziaOn8XKIv0YrY4iijRGENfjH8W7uur/SX8e6g/r8sVJRwKFjMrC1q2Bj2W3WB+x2KqFsCK2kgzkOulchkH1EaLJJMu6Y/haVqeSAYqstt7TjnisDDqkvPJjKmwN+HE/+o1jDwugIyuxf52DleIbZqzOqMTEFO7M7PA2NwdwIzMdQlJ1AiwSBFg1SAH5SLovnQrv6/g4Etfg1Qs7ly+vqca/mUTGUpmSzpZ3EheraN737oInFpvme5vMhWwwAaK6urjb46eekc6pZ6pEuQy2LkHbd0gEyV8d6/GQ5/ZHGzqvKkk07wvWa+j/YqfIUz4lCiHPMz/j2dyNjk37+lVJjBqixAppQvhzMcYkZ4QQ0erbgmP8WiPYJcTNE3KC91SeM52scYC+q6GC7oEgJIl8YbrUPiJ2Bnuc3DAQgSIakklnMr9Gdl9dSMW05S8HKV1wVKsCu8aKiOeOwtvbspKNwP9CTn8Nvrgu55ot+LecmOi7cPO8L1535IAGbWugt8nQijwBpojhEhtVfasABCu1xOCIuyQ6VlFtf2oAjUNEuxgmpca4FoByR6Ej0tUVrBkBK1h0trUxzk4mGicMj7xuj5Zd/NBQnAfoyxZehEhuALDt+Dv9OJup+WIuU5lnYOaPORiifO34TZ+f2GPdGFP4r9k+7Y4XXD1FG4rADFSwbE/Psqm6A19KL6giS3UMJGCpDHL0zK5+OPJ4f0cPy+x1QUw6UfFodiF34SxMzgufbkYGJvMcNJ8EjA00To0RLnz5JsKj52yBakDbyDbcd8V93RD+XQ+R12f9qSrzU5ZafUzfszAsJzushlicvy4dXA9uwao4t+zgfAWuemO5tgfs/zl2QJ+3n8sAFmTTBn6jdNybOvE6feskt+bcoPtwI2vqb7goiT4EpOqvbk8fwFoM/tgXhtj4vjWb+4kKXwEiVLzlcyVpY9jx02H559wYUDmbXAVVzcHZa89kk7biNnaX18qeRQ13nMnDIt8Xja3V6s2oHzq3nRSmLmPU7hWJJ8LaUMrH9wzlzNWp0M5NIEx1ue7VAnBwnS9Our25xQ/UlaDCOcYQxDcGGOVYrzahAMfOZ/3yZGYI6dTJLXFxH9HixfQygRW0885Z6ypJbapxGshQ1LGkrbsRYJ0bwT+BjA/WDenUOS9EMlELKZil1vIdxbLBMfbfa3H77XLBBJz0vxkxf247QmtklVtC77SxOxJkKd6cRQuCiTFdfaT2HXUOnfTlCgys1nJe93z7DAeByOEjL/ipWY2j2NJkS//PWjsRi4uNGV8yN3SPOXspE3fq7Oxc/",K="aalst8-hp-key",E=document.getElementById('e');
+const b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),[iv,ct]=D.split('.').map(b);
+async function open(raw){const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+ const z=await crypto.subtle.decrypt({name:'AES-GCM',iv},k,ct);
+ const t=await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+ document.open();document.write(t);document.close();}
+if(!crypto.subtle||!window.DecompressionStream){E.textContent='Deze browser wordt niet ondersteund. Probeer Chrome, Edge, Safari of Firefox (recente versie).';return;}
+const m=localStorage.getItem(K);if(m){try{await open(b(m));return;}catch(x){localStorage.removeItem(K);}}
+document.getElementById('f').onsubmit=async ev=>{ev.preventDefault();E.textContent='Bezig met openen…';
+ try{const pk=await crypto.subtle.importKey('raw',new TextEncoder().encode(document.getElementById('p').value),'PBKDF2',false,['deriveBits']);
+  const raw=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b(S),iterations:600000},pk,256));
+  await crypto.subtle.decrypt({name:'AES-GCM',iv},await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']),ct);
+  if(document.getElementById('r').checked)localStorage.setItem(K,btoa(String.fromCharCode(...raw)));
+  await open(raw);}catch(x){E.textContent='Onjuist wachtwoord.';}};})();
+</script></body></html>
